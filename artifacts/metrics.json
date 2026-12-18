@@ -1,0 +1,175 @@
+{
+  "source": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+  "months": {
+    "2025-01": {
+      "raw_rows": 3475226,
+      "eligible_rows": 3405735,
+      "sampled_rows": 80000,
+      "sha256": "9af277e4c0d3f9deb30644da822981e1e7df6af58313170fd3aa8a474485488a"
+    },
+    "2025-02": {
+      "raw_rows": 3577543,
+      "eligible_rows": 3510453,
+      "sampled_rows": 35000,
+      "sha256": "037cba555a73663f3a51a2c27816e40e3feb364769942bdf122b9da31e377bd3"
+    },
+    "2025-03": {
+      "raw_rows": 4145257,
+      "eligible_rows": 3934263,
+      "sampled_rows": 50000,
+      "sha256": "20c4b77cce457b7cfdae77c5069ca7dc91c167f876a41467f4502ab69487a186"
+    }
+  },
+  "calibration_offset_min": 0.341323277481826,
+  "interval_target": 0.8,
+  "baseline_mae": 5.840781000000001,
+  "global_median_mae": 7.988628999999999,
+  "model_mae": 4.103495213836121,
+  "uncalibrated_coverage": 0.7613,
+  "uncalibrated_width": 11.676901462168276,
+  "coverage": 0.79416,
+  "mean_width": 12.358651711998224,
+  "baseline_route_fallback": 0.2717,
+  "below_range": 0.07584,
+  "above_range": 0.13,
+  "by_time": [
+    {
+      "time_band": "Off-peak",
+      "trips": 17043,
+      "coverage": 0.8039664378337147,
+      "mae": 3.368696218159745,
+      "width": 10.80630567674728
+    },
+    {
+      "time_band": "AM rush",
+      "trips": 5391,
+      "coverage": 0.8158041179744018,
+      "mae": 4.63865889531531,
+      "width": 14.429664220754637
+    },
+    {
+      "time_band": "Midday",
+      "trips": 14350,
+      "coverage": 0.7725435540069686,
+      "mae": 4.884391902817573,
+      "width": 13.412931356264211
+    },
+    {
+      "time_band": "PM rush",
+      "trips": 13216,
+      "coverage": 0.7961561743341404,
+      "mae": 3.9848696379867223,
+      "width": 12.370977086457893
+    }
+  ],
+  "high_error_routes": [
+    {
+      "PULocationID": 132,
+      "DOLocationID": 230,
+      "trips": 76,
+      "coverage": 0.75,
+      "mae": 9.775270005119307,
+      "width": 24.0532845710017,
+      "mean_actual": 56.18267543859649
+    },
+    {
+      "PULocationID": 138,
+      "DOLocationID": 230,
+      "trips": 91,
+      "coverage": 0.6813186813186813,
+      "mae": 8.495532439156438,
+      "width": 19.59147293543624,
+      "mean_actual": 36.52875457875458
+    },
+    {
+      "PULocationID": 132,
+      "DOLocationID": 48,
+      "trips": 44,
+      "coverage": 0.75,
+      "mae": 8.486092004619687,
+      "width": 23.625085549768517,
+      "mean_actual": 55.7094696969697
+    },
+    {
+      "PULocationID": 132,
+      "DOLocationID": 132,
+      "trips": 47,
+      "coverage": 0.851063829787234,
+      "mae": 8.307889067336841,
+      "width": 22.937469770005976,
+      "mean_actual": 10.379432624113475
+    },
+    {
+      "PULocationID": 132,
+      "DOLocationID": 164,
+      "trips": 48,
+      "coverage": 0.7916666666666666,
+      "mae": 7.668193493645354,
+      "width": 19.612715641017108,
+      "mean_actual": 46.81180555555556
+    },
+    {
+      "PULocationID": 138,
+      "DOLocationID": 163,
+      "trips": 47,
+      "coverage": 0.723404255319149,
+      "mae": 7.599111955975038,
+      "width": 19.247290293027543,
+      "mean_actual": 38.2095744680851
+    },
+    {
+      "PULocationID": 138,
+      "DOLocationID": 161,
+      "trips": 67,
+      "coverage": 0.6865671641791045,
+      "mae": 6.625983442791397,
+      "width": 14.49401928427565,
+      "mean_actual": 32.30323383084577
+    },
+    {
+      "PULocationID": 138,
+      "DOLocationID": 164,
+      "trips": 43,
+      "coverage": 0.627906976744186,
+      "mae": 6.592946157443714,
+      "width": 13.53422459117403,
+      "mean_actual": 30.27248062015504
+    },
+    {
+      "PULocationID": 230,
+      "DOLocationID": 138,
+      "trips": 63,
+      "coverage": 0.7142857142857143,
+      "mae": 6.381209453216514,
+      "width": 14.64359861657294,
+      "mean_actual": 33.18571428571428
+    },
+    {
+      "PULocationID": 68,
+      "DOLocationID": 68,
+      "trips": 59,
+      "coverage": 0.864406779661017,
+      "mae": 5.692868639228336,
+      "width": 7.827170720533426,
+      "mean_actual": 8.690960451977402
+    },
+    {
+      "PULocationID": 230,
+      "DOLocationID": 230,
+      "trips": 44,
+      "coverage": 0.7727272727272727,
+      "mae": 5.157619508494751,
+      "width": 11.333693833417255,
+      "mean_actual": 8.59280303030303
+    },
+    {
+      "PULocationID": 186,
+      "DOLocationID": 237,
+      "trips": 42,
+      "coverage": 0.5952380952380952,
+      "mae": 4.834130688867341,
+      "width": 11.978056929899502,
+      "mean_actual": 20.738492063492064
+    }
+  ]
+}
